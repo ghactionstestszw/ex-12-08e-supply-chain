@@ -6,5 +6,8 @@
   "scripts": {
     "build": "node -e \"require('fs').mkdirSync('dist',{recursive:true});require('fs').copyFileSync('src/server.js','dist/server.js')\"",
     "test": "node --test"
+  },
+  "dependencies": {
+    "minimist": "^1.2.5"
   }
 }

@@ -1,0 +1,10 @@
+{
+  "name": "supply-chain-demo",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "node -e \"require('fs').mkdirSync('dist',{recursive:true});require('fs').copyFileSync('src/server.js','dist/server.js')\"",
+    "test": "node --test"
+  }
+}
